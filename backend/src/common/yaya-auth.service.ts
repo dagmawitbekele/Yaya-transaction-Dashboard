@@ -16,8 +16,6 @@ export class YayaAuthService {
     const timestamp = Date.now().toString();
     const bodyString = method === 'POST' ? JSON.stringify(body) : '';
     const prehash = `${timestamp}${method.toUpperCase()}${endpoint}${bodyString}`;
-
-    // Correct: base64 encoding
     const signature = crypto
       .createHmac('sha256', this.apiSecret)
       .update(prehash)
