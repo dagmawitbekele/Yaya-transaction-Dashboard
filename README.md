@@ -65,7 +65,7 @@ npm run dev
 
 📸 Screenshots
 
-<img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/57b5909f-b2e9-4101-878a-e86f16ce6c74" />
+<img width="1280" height="719" alt="image" src="[https://github.com/user-attachments/assets/57b5909f-b2e9-4101-878a-e86f16ce6c74](https://github.com/dagmawitbekele/Yaya-transaction-Dashboard/tree/main/frontend/src/assets)/photo_2025-08-27_09-41-01.jpg" />
 <img width="417" height="234" alt="image" src="https://github.com/user-attachments/assets/17fb1d0c-2a20-4842-9c05-02d4eeef74f9" />
 <img width="477" height="268" alt="image" src="https://github.com/user-attachments/assets/d9191ed6-dd61-4577-a069-5111f104463b" />
 <img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/a08a06a0-5f60-49d9-9e6e-650f92fcc848" />
