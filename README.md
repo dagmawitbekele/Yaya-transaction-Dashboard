@@ -3,6 +3,11 @@
 This is a **full-stack application** built with **React (frontend)** and **NestJS (backend)** to display and analyze transactions from the **Yaya API**.  
 The app provides a clean **dashboard UI** with transaction details, analytics, and secure API integration.
 
+
+![image alt](https://github.com/dagmawitbekele/Yaya-transaction-Dashboard/blob/40177a6b57d700901e85c0267da4124060e52c0f/frontend/src/assets/photo_2025-08-27_09-41-01.jpg)
+![image alt](https://github.com/dagmawitbekele/Yaya-transaction-Dashboard/blob/40177a6b57d700901e85c0267da4124060e52c0f/frontend/src/assets/photo_2025-08-27_09-42-41.jpg)
+
+![image alt](https://github.com/dagmawitbekele/Yaya-transaction-Dashboard/blob/39d9995a8451c8170644ea70a311a359b7ca8863/frontend/src/assets/photo_2025-08-26_14-41-58.jpg)
 ---
 
 ## 🚀 Features
@@ -20,7 +25,38 @@ The app provides a clean **dashboard UI** with transaction details, analytics, a
 - **CORS enabled** for frontend connection  
 
 ---
+📌 Assumptions
+🔸 Transaction Data Format
+Each transaction includes fields like:
 
+json
+Copy code
+{
+  "id": "123",
+  "amount": 250,
+  "type": "income",
+  "date": "2025-08-20",
+  "description": "Payment received"
+}
+🔸 Yaya API Authentication
+Handled in YayaAuthService (backend)
+
+Secrets are never exposed on the frontend
+
+🔸 Environment Variables
+All keys, secrets, and URLs are stored in .env files
+
+🧠 Problem-Solving Approach
+🔹 Divide and Conquer
+Built backend (NestJS) first to securely fetch data from Yaya API
+
+Then developed frontend (React) to consume backend API
+
+🔹 Security Best Practices
+API key stored in backend only (not exposed in frontend)
+used .env files for configration
+
+---
 ## ⚙️ Installation
 
 ### 1️⃣ Clone the repository
@@ -87,41 +123,3 @@ Verify income/expense icons, totals, and balance calculation
 
 Test Dark/Light mode UI
 
-📌 Assumptions
-🔸 Transaction Data Format
-Each transaction includes fields like:
-
-json
-Copy code
-{
-  "id": "123",
-  "amount": 250,
-  "type": "income",
-  "date": "2025-08-20",
-  "description": "Payment received"
-}
-🔸 Yaya API Authentication
-Handled in YayaAuthService (backend)
-
-Secrets are never exposed on the frontend
-
-🔸 Environment Variables
-All keys, secrets, and URLs are stored in .env files
-
-🧠 Problem-Solving Approach
-🔹 Divide and Conquer
-Built backend (NestJS) first to securely fetch data from Yaya API
-
-Then developed frontend (React) to consume backend API
-
-🔹 Security Best Practices
-API key stored in backend only (not exposed in frontend)
-
-Used .env files for configuration
-
-📖 Further Reading
-GitHub Markdown Guide
-
-NestJS Documentation
-
-React Documentation
