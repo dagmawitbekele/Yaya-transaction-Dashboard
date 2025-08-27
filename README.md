@@ -9,7 +9,9 @@ The app provides a clean **dashboard UI** with transaction details, analytics, a
 
 ![image alt](https://github.com/dagmawitbekele/Yaya-transaction-Dashboard/blob/39d9995a8451c8170644ea70a311a359b7ca8863/frontend/src/assets/photo_2025-08-26_14-41-58.jpg)
 ---
-
+Demo video
+https://www.loom.com/embed/8434b9ab779c4f98b277e646a338877c?hide_owner=true&hide_share=true&hide_embed_top_bar=true
+---
 ## 🚀 Features
 
 ### 🔹 Frontend (React + Vite + TailwindCSS)
